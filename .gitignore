@@ -1,0 +1,18 @@
+# Use an explicit list so local recordings, evidence and environments stay local.
+*
+!/.gitignore
+!/README.md
+!/CODEX.md
+!/RESULTS.md
+!/requirements.txt
+!/SHA256SUMS
+!/vision.py
+!/motion.py
+!/history.py
+!/probe.py
+!/net.py
+!/training.py
+!/pair.py
+!/verify_weights.py
+!/pin2.onnx
+!/pin2.safetensors
